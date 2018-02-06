@@ -1,5 +1,17 @@
 Here is a description of the different options of the tool
 
+## Main Window
+
+### Frames per second
+
+You have to set a fps number prior to running a game. Many games accept any value and rely on the vsync parameter to either have to game running at fixed fps depending on the screen framerate, or uncapped fps. In this case, you can set the value you want, and libtas will simulate an activated vsync with the corresponding framerate. It means that the time will advance by exactly 1/fps seconds after each screen draw.
+
+Some games are build with a constant framerate in mind, and setting another fps value will trigger abnormal results (like duplicate frames). In this case, it is possible to guess the intended game framerate by setting fps to 0. This will deactivate the deterministic timer, meaning that the game will access the real system time. Then, you can run the game and look at the obtained fps value. This mode is not meant to be used for TASing, because it makes inputs recording non-deterministic.
+
+### System Time
+
+The System Time is the time that is accessed by the game. It can be set before starting the game to have different starting times. Because system time is often use as a seed to a random number generator, setting this value can affect the random behaviors in the game. This is why initial system time is stored in movie files. When the game has started, this value shows the current time that the game has access to.
+
 ## File
 
 ### Executable Options
@@ -50,3 +62,23 @@ For now, this functionality does not work in some games. If you see a black scre
 ### Backup savefiles in memory
 
 This option aims at preventing the game to save in savefiles. This is useful to keep the same state of the game whenever you load a savestate or you quit and restart the game. To enable that, libtas detects if the game opens a regular file in write mode, and instead opens a virtual file in memory with a copy of the content of the actual file. The game does not notice it and uses regular file commands (e.g. read, write, seek) on it. Because this virtual file is in memory, it is saved inside savestates and is recovered when loading a savestate. Also, when the game is closed, all the modifications in the virtual file are lost.
+
+## Tools
+
+### Configure Encode
+
+Video encode is configured in this window. The program detects all available audio and video codecs in the system. Also, the container to be used is determined from the file extension (e.g. name your video `encode.mkv` will use the Matroska container). Beware that the container/codec compatibility is not tested (yet).
+
+### Ram Search
+
+There is a rudimentary Ram Search feature implemented. To start a new search, you need to:
+
+1. Check the memory regions you want to include. In the most common case, you will want to only include `Heap` and `Anon RW Mapping` which are the two regions of dynamically allocated read/write memory.
+
+2. Choose `Unknown/Previous Value` if you don't want to filter the results, or `Specific Value` if you want to filter base on a comparison to a specific value. In that case, fill the value and the operator above. Be careful that the allocated memory can be very big in some games, so whenever possible, filter the results for a new search. Also, try to filter the value `0` because a non-negligible part of memory contains zeros. If too many results are retained, the program will **crash**
+
+3. Choose the type of variable to search for, and how it will be displayed
+
+4. Press `New`
+
+Then, for more filtering, set the appropriate parameters and press `Search`. If you find a result that you want to keep, you can select the row and press `Add Watch`. You will be able to save the address and apply a label. Then, the saved addresses are available in the `Ram Watch` menu.
