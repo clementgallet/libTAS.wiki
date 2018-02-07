@@ -14,3 +14,11 @@ Supported inputs are:
 ### Audio
 
 Audio playback needs to be controlled for a correct playback when game is paused, and for audio dumping. Audio sources are intercepted from the audio library calls made by the game, and are mixed together by libtas and played back at frame boundaries. The currently supported high-level audio libraries are SDL1 Audio, SDL2 Audio and OpenAL. Also, low-level ALSA and PulseAudio Simple APIs are supported, so that other high-level libraries (like FMOD) are still working.
+
+## Supported games
+
+* Raw SDL1/OpenGL games: Braid
+* Raw SDL2 games: VVVVVV
+* Raw SDL2/OpenGL games: Braid, Dustforce, Limbo (x86 only), Shovel Knight, SteamWorld Dig (x86 only), Super Hexagon, Super Meat Boy, Volgarr (x86 only)
+* [FNA](http://www.flibitijibibo.com/index.php?page=Portfolio/Tools#01_FNA.txt) games
+* [Chowdren](http://mp2.dk/chowdren/) games
