@@ -15,7 +15,7 @@ Supported inputs are:
 
 Audio playback needs to be controlled for a correct playback when game is paused, and for audio dumping. Audio sources are intercepted from the audio library calls made by the game, and are mixed together by libtas and played back at frame boundaries. The currently supported high-level audio libraries are SDL1 Audio, SDL2 Audio and OpenAL. Also, low-level ALSA and PulseAudio Simple APIs are supported, so that other high-level libraries (like FMOD) are still working.
 
-## Supported games
+## Some supported games
 
 * Raw SDL1/OpenGL games: Braid
 * Raw SDL2 games: VVVVVV
