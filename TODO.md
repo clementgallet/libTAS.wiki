@@ -5,5 +5,3 @@
 * Add the option to make certain threads to run synchronously, i.e. don't start the thread but call the function instead.
 * Add to the state loading code the ability to stop and recover threads. It would need to build a correspondence table between game pthread ids and real pthread ids, and wrap every pthread functions that use the pthread id.
 * Add info/warning/error messages on the game screen instead of on alert windows.
-* Finish the gamepad TAS inputs to support analog inputs
-* Switch to a better UI toolkit (probably QT?)
