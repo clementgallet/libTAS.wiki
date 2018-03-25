@@ -28,16 +28,7 @@ You must be using Mesa 3D to be able to use this option, which usually means tha
 
 ### Add performance flags to software rendering
 
-When software rendering is on, you can check some performance flags for llvmpipe driver to skip some steps in the rendering pipeline, which can gives a small performance boost:
-
-* `texmem`: minimize texture cache footprint
-* `no_mipmap`: MIP_FILTER_NONE always
-* `no_linear`: FILTER_NEAREST always
-* `no_mip_linear`: MIP_FILTER_LINEAR ==> _NEAREST
-* `no_tex`: sample white always
-* `no_blend`: disable blending
-* `no_depth`: disable depth buffering entirely
-* `no_alphatest`: disable alpha testing
+When software rendering is on, you can check some performance flags for llvmpipe driver to skip some steps in the rendering pipeline, which can gives a small performance boost.
 
 ## Runtime
 
@@ -47,7 +38,7 @@ Some game expects, at some point, the time to advance, and wait in a loop, query
 
 ### Savestates
 
-The `Ignore memory segments` menu contains what kind of memory segments to exclude from the savestates. By default, you would want to check everything so that savestates have a smaller size. If you encounter frequent crashes during state loading, you can try to uncheck items to save more into savestates.
+The `Ignore memory segments` menu contains what kind of memory segments to exclude from the savestates. You should leave the default values unless you want to reduce savestate memory usage.
 
 ### Save screen
 
