@@ -1,4 +1,8 @@
-LibTAS has been initially developed to support games that are using [Simple DirectMedia Layer](https://www.libsdl.org/) (SDL) for rendering (both software and OpenGL rendering). SDL is a cross-platform library for developing games. It is used in many commercial Linux games, either directly, or by using a high level framework that uses SDL as an intermediate layer. This includes [FNA](https://fna-xna.github.io/), a reimplementation of Microsoft XNA, or [Chowdren](http://mp2.dk/chowdren/), a cross-platform runtime for Clickteam Fusion games. There has been some development to handle low-level rendering to support more games, but this hasn't been much tested. Some Unity games like Teslagrad seem to work fine.
+LibTAS has been initially developed to support games that are using [Simple DirectMedia Layer](https://www.libsdl.org/) (SDL) for rendering (both software and OpenGL rendering). SDL is a cross-platform library for developing games. It is used in many commercial Linux games, either directly, or by using a high level framework that uses SDL as an intermediate layer. This includes [FNA](https://fna-xna.github.io/), a reimplementation of Microsoft XNA, or [Chowdren](http://mp2.dk/chowdren/), a cross-platform runtime for Clickteam Fusion games.
+
+There has been some development to handle low-level rendering to support more games, but this hasn't been much tested. Some Unity games like Teslagrad seem to work fine.
+
+Also, Steam games does not currently work, because Steam is messing with our code injection. So a drm-free version should be used.
 
 ### Rendering
 
