@@ -18,7 +18,21 @@ The System Time is the time that is accessed by the game. It can be set before s
 
 When the game requires to be run from a specific working directory, the `Run path` field must be set to that directory. Also, if the game is bundled with its own shared libraries, you probably want to add that library directory path to `Library path` field
 
+## Movie
+
+### Input Editor
+
+Opens a window showing the inputs of the playing movie. The first column shows the frame number and each subsequent column indicates the value of each single input present in the movie. For binary inputs (keys, mouse buttons, controller buttons), each cell indicates if that input was pressed at the corresponding frame, and it is possible to toggle that input by left-clicking on it. For analog inputs (mouse coordinates, controller axes), each cell indicates the value of the input at the corresponding frame, and it is possible to modify the value by double-clicking on it. However, it is not possible to edit an input before the current frame (past inputs).
+
+It is possible to change the label of an input, or to add an input column by right-clicking on a column header. Also, it is possible to insert, delete or clear frames by right-clicking on a cell.
+
+When the input editor is opened, the savestates work a bit differently. When in recording mode, if you load a savestate, it will load the entire movie even past the current frame of the savestate.
+
 ## Video
+
+### Virtual screen resolution
+
+This option allows to simulates a monitor that only supports the specified resolution, so that games may conform with this setting and display at the specified resolution. This is useful to encode movies at a higher resolution than the monitor resolution.
 
 ### Force software rendering
 
@@ -30,6 +44,10 @@ You must be using Mesa 3D to be able to use this option, which usually means tha
 
 When software rendering is on, you can check some performance flags for llvmpipe driver to skip some steps in the rendering pipeline, which can gives a small performance boost.
 
+### On-screen Display (OSD)
+
+Displays some information on the game screen such as framecount, inputs and notifications. The placement of those texts can be modified, and can be displayed in the encode video.
+
 ## Runtime
 
 ### Time tracking
@@ -38,7 +56,9 @@ Some game expects, at some point, the time to advance, and wait in a loop, query
 
 ### Savestates
 
-The `Ignore memory segments` menu contains what kind of memory segments to exclude from the savestates. You should leave the default values unless you want to reduce savestate memory usage.
+The `Incremental savestates` option allows to take advantage of the recent [soft-dirty bit](https://lwn.net/Articles/546966/) pushed by [CRIU](https://criu.org) project, which can track which memory pages have been written to. When the first savestate is triggered, a complete memory dump is performed (like a regular savestate), but the soft-dirty bit is cleared. If another savestate is performed, only the memory pages that were modified since are saved, leading to lightweight savestates. However, to be effective, this option requires the user to make the first savestate as late as possible.
+
+It is also possible to store savestates in RAM. This is good for users that don't have an SSD, but no check is performed if there is enough remaining memory when savestating.
 
 ### Save screen
 
