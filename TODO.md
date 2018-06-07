@@ -1,9 +1,6 @@
 ### Near future
 
-* Check for zero pages when saving a state using `/proc/self/pagemap` flags
-* Implement incremental savestates. Using the soft_dirty flag introduced in kernel 3.11, we can access to which pages have been written since a savestate was made, and only write the modified pages. It is performed by [CRIU](https://criu.org/Memory_changes_tracking)
 * Input editor:
-  * Show and edit analog inputs (mouse/controller axes)
   * Add copy/cut/paste features
 * Restructure savefile handling to support renaming/removing files
 * Fix savestates done on non-draw frames (need to save the return/register address from the altstack in the savestate and restore them when loading)
