@@ -8,6 +8,7 @@
 * Hook FMOD audio library
 * Add the possibility in ramwatch to search for chains of address indirections from static region to a specific address (like in CheatEngine) so that we can keep relevent addresses after the game has restarted
 * Add string type in ramsearch
+* Add ramwatch display on screen
 
 ### Not so near future
 
