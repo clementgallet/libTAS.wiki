@@ -2,13 +2,15 @@
 
 * Input editor:
   * Add copy/cut/paste features
+* RAM Search/Watch:
+  * Add the possibility to search for chains of address indirections from static region to a specific address (like in CheatEngine) so that we can keep relevent addresses after the game has restarted
+  * Add string and array types
+  * Add the possibility to poke values
+  * Add ramwatch display on screen
 * Restructure savefile handling to support renaming/removing files
 * Fix savestates done on non-draw frames (need to save the return/register address from the altstack in the savestate and restore them when loading)
 * Add tooltips to help the user
 * Hook FMOD audio library
-* Add the possibility in ramwatch to search for chains of address indirections from static region to a specific address (like in CheatEngine) so that we can keep relevent addresses after the game has restarted
-* Add string type in ramsearch
-* Add ramwatch display on screen
 
 ### Not so near future
 
