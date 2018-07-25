@@ -4,7 +4,6 @@ The tool records inputs into a movie file which has a `.ltm` extension. It is ac
 movie_framecount=81 ; frame count of the movie file
 framerate_num=60 ; numerator of the number of frames per second
 framerate_den=1 ; denominator of the number of frames per second
-game_name=SuperMeatBoy ; name of the game binary
 initial_time_nsec=0 ; number of nanoseconds of the initial system time
 initial_time_sec=0 ; number of seconds of the initial system time
 keyboard_support=true ; are keyboard inputs sent to the game
