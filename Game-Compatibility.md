@@ -2,7 +2,7 @@ LibTAS has been initially developed to support games that are using [Simple Dire
 
 There has been some development to handle low-level rendering to support more games, but this hasn't been much tested. Some Unity games like Teslagrad seem to work fine.
 
-Also, Steam games does not currently work, because Steam is messing with our code injection. So a drm-free version should be used.
+Also, Steam games does not currently work, because Steam is messing with our code injection. So a drm-free version should be used, except if the [game is or can be made drm-free](http://steam.wikia.com/wiki/List_of_DRM-free_games)
 
 ### Rendering
 
@@ -23,6 +23,6 @@ Audio playback needs to be controlled for a correct playback when game is paused
 
 * Raw SDL1/OpenGL games: Braid
 * Raw SDL2 games: VVVVVV
-* Raw SDL2/OpenGL games: Braid, Dustforce, Limbo (x86 only), Shovel Knight, SteamWorld Dig (x86 only), Super Hexagon, Super Meat Boy, Volgarr (x86 only)
+* Raw SDL2/OpenGL games: Braid, Dustforce, Limbo (x86 only), Shovel Knight, SteamWorld Dig (x86 only), Super Hexagon, Super Meat Boy, Volgarr (x86 only), SteamWorld Dig 2, The End Is Nigh, 
 * [FNA](http://www.flibitijibibo.com/index.php?page=Portfolio/Tools#01_FNA.txt) games
 * [Chowdren](http://mp2.dk/chowdren/) games
