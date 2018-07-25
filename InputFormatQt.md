@@ -1,9 +1,11 @@
 The tool records inputs into a movie file which has a `.ltm` extension. It is actually a `tar.gz` archive which contains two text files. The first one is `config.ini`, containing all meta-data of the movie file. It consists of a list of key/value pairs. Here is an example of such a file, with added comments:
 ```
 [General]
-movie_framecount=81 ; frame count of the movie file
+game_name=SuperMeatBoy ; name of the game executable
+frame_count=81 ; frame count of the movie file
 framerate_num=60 ; numerator of the number of frames per second
 framerate_den=1 ; denominator of the number of frames per second
+authors=me ; authors of the movie
 initial_time_nsec=0 ; number of nanoseconds of the initial system time
 initial_time_sec=0 ; number of seconds of the initial system time
 keyboard_support=true ; are keyboard inputs sent to the game
