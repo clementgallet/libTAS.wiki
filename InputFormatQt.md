@@ -1,18 +1,17 @@
 The tool records inputs into a movie file which has a `.ltm` extension. It is actually a `tar.gz` archive which contains two text files. The first one is `config.ini`, containing all meta-data of the movie file. It consists of a list of key/value pairs. Here is an example of such a file, with added comments:
 ```
 [General]
-frame_count=81
-framerate=60 ; number of frames per second
+movie_framecount=81 ; frame count of the movie file
+framerate_num=60 ; numerator of the number of frames per second
+framerate_den=1 ; denominator of the number of frames per second
 game_name=SuperMeatBoy ; name of the game binary
 initial_time_nsec=0 ; number of nanoseconds of the initial system time
 initial_time_sec=0 ; number of seconds of the initial system time
-keyboard_support=true
+keyboard_support=true ; are keyboard inputs sent to the game
 libtas_major_version=1
 libtas_minor_version=1
 libtas_patch_version=0
-mouse_support=true
-movie_length_nsec=350000000 ; number of nanoseconds of the movie length
-movie_length_sec=1 ; number of seconds of the movie length
+mouse_support=true ; are mouse inputs sent to the game
 nb_controllers=0 ; up to 4 controllers are supported
 rerecord_count=0
 
