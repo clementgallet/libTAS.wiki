@@ -21,8 +21,8 @@ Audio playback needs to be controlled for a correct playback when game is paused
 
 ## Some supported games
 
-| Game | Engine/Framework | Sound | Status | Comments |
-| ---- | ---------------- | ----- | ------ | -------- |
+| Game | Framework | Sound | Status | Comments |
+| ---- | --------- | ----- | ------ | -------- |
 | Bastion | FNA | FMOD | softlock at splashscreen | |
 | Braid | SDL1 or SDL2     | SDL Audio | working | Offset between system and game cursor |
 | Celeste | FNA/SDL2 | FMOD | working | Needs `Time tracking > Main thread > clock_gettime()` to prevent softlocks, variable loading times |
