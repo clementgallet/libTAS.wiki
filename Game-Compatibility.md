@@ -21,8 +21,33 @@ Audio playback needs to be controlled for a correct playback when game is paused
 
 ## Some supported games
 
-* Raw SDL1/OpenGL games: Braid
-* Raw SDL2 games: VVVVVV
-* Raw SDL2/OpenGL games: Braid, Dustforce, Limbo (x86 only), Shovel Knight, SteamWorld Dig (x86 only), Super Hexagon, Super Meat Boy, Volgarr (x86 only), SteamWorld Dig 2, The End Is Nigh, 
-* [FNA](http://www.flibitijibibo.com/index.php?page=Portfolio/Tools#01_FNA.txt) games
-* [Chowdren](http://mp2.dk/chowdren/) games
+| Game  | Arch | Engine/Framework | Sound | Status | Comments |
+| ----- | ---- | ---------------- | ----- | ------ | -------- |
+| Bastion | 64 | FNA | FMOD | softlock at splashscreen | |
+| Braid | 32/64 | SDL1 or SDL2     | SDL Audio | working | Offset between system and game cursor |
+| Celeste | 32/64 | FNA/SDL2 | FMOD | working | Needs `Time tracking > Main thread > clock_gettime()` to prevent softlocks, variable loading times |
+| Dead Cells | 64 | Heaps/SDL2 | OpenAL | working | Needs `Time tracking > Main thread > gettimeofday()` to prevent softlocks, randomness not controlled |
+| Dustforce | 32/64 | SDL2 | OpenAL | working | |
+| FEZ | 32/64 | FNA/SDL2 | OpenAL | working | Needs `Time tracking > Main thread > clock_gettime()` to prevent softlocks |
+| Freedom Planet | 32/64 | Chowdren/SDL2 | OpenAL | working | |
+| Faster Than Light | 32/64 | None? | BASS | crash at startup | ALSA function not hooked |
+| Guacamelee | 32 | SDL2 | FMOD | softlock at splashscreen | |
+| Hyper Light Drifter | 32 | GM:S | GM:S? | working | Relies on `Time tracking > Main thread > clock_gettime()` for frame advance |
+| Hollow Knight | 64 | Unity | Unity? | working | Audio not supported |
+| Hotline Miami | 32 | Qt5 | OpenAL | instable | Common freezes, relies entirely on time hack, rendering thread is not main thread (thanks Qt...)! |
+| Limbo | 32 | SDL2 | SDL Audio | working | Needs `Time tracking > Main thread > SDL_GetPerformanceCounter()` to prevent a softlock at startup |
+| Metal Slug | 64 | SDL2 | SDL Audio | working | |
+| Owlboy | 32/64 | FNA/SDL2 | OpenAL | working | Needs `Time tracking > Main thread > clock_gettime()` to prevent softlocks |
+| Papers Please | 32 | OpenFL | ?? | softlocks at startup | Uses SDL Timer which is not supported |
+| Rogue Legacy | 32/64 | FNA/SDL2 | OpenAL | crash at startup | Crash at audio buffer init |
+| Shovel Knight | 32/64 | SDL2 | FMOD | working | |
+| SteamWorld Dig | 32 | None | OpenAL | working | Needs `Time tracking > Main thread > clock_gettime()` to prevent a softlock at startup |
+| SteamWorld Dig 2 | 64 | SDL2 | OpenAL | working | Needs `Time tracking > Main thread > SDL_GetPerformanceCounter()` to prevent a softlock at startup, variable loading times |
+| Super Hexagon | 32/64 | SDL2 | OpenAL | working | |
+| Super Meat Boy | 32/64 | SDL2 | OpenAL | working | |
+| Teslagrad | 64 | Unity | Unity? | working | |
+| The End Is Nigh | 32/64 | SDL2 | OpenAL | working | Variable splash screen time |
+| TowerFall Ascension | 32/64 | FNA/SDL2 | OpenAL | working | Needs `Time tracking > Main thread > clock_gettime()` to prevent softlocks |
+| Undertale | 32 | GM:S | GM:S? | working | Relies on `Time tracking > Main thread > clock_gettime()` for frame advance |
+| Volgarr | 32 | SDL2 | SDL Audio | working | Needs `-vsync=2` to get consistant startup. Variable loading time between levels, removed by a game setting |
+| VVVVVV | 32/64 | SDL2 | SDL Audio | working | fps is 1000/34, letterbox mode forces 320x240 because logical size is not supported |
