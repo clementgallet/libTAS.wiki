@@ -22,6 +22,7 @@ Audio playback needs to be controlled for a correct playback when game is paused
 ## Some supported games
 | Game | Framework | Status | Comments |
 | ---- | --------- | ------ | -------- |
+| Antichamber         | Unreal Engine | crash at startup | |
 | Bastion             | FNA           | softlock at splashscreen | |
 | Braid               | SDL1 or SDL2  | working | Offset between system and game cursor |
 | Celeste             | FNA/SDL2      | working | Needs `Time tracking > Main thread > clock_gettime()` to prevent softlocks, variable loading times |
@@ -34,6 +35,7 @@ Audio playback needs to be controlled for a correct playback when game is paused
 | Hyper Light Drifter | GM:S          | working | Relies on `Time tracking > Main thread > clock_gettime()` for frame advance |
 | Hollow Knight       | Unity         | working | Audio not supported |
 | Hotline Miami       | Qt5           | instable | Common freezes, relies entirely on time hack, rendering thread is not main thread (thanks Qt...)! |
+| Jazzpunk            | Unity         | working | Mouse movement uses warp and is not usable |
 | Limbo               | SDL2          | working | Needs `Time tracking > Main thread > SDL_GetPerformanceCounter()` to prevent a softlock at startup |
 | Metal Slug          | SDL2          | working | |
 | Owlboy              | FNA/SDL2      | working | Needs `Time tracking > Main thread > clock_gettime()` to prevent softlocks |
