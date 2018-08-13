@@ -4,11 +4,9 @@
   * Add copy/cut/paste features
 * RAM Search/Watch:
   * Add string and array types
-* Restructure savefile handling to support renaming/removing files
 * Intercept accesses to /dev/urandom as a source of randomness
 * Fix savestates done on non-draw frames (need to save the return/register address from the altstack in the savestate and restore them when loading)
 * Add tooltips to help the user
-* Hook FMOD audio library
 
 ### Not so near future
 
