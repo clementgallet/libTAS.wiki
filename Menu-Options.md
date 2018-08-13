@@ -78,7 +78,7 @@ This option aims at preventing the game to save in savefiles. This is useful to 
 
 ### Configure Encode
 
-Video encode is configured in this window. The program detects all available audio and video codecs in the system. Also, the container to be used is determined from the file extension (e.g. name your video `encode.mkv` will use the Matroska container). Beware that the container/codec compatibility is not tested (yet).
+Video encode is configured in this window. The program offers some audio and video codecs as dropdown menu, which fills the corresponding ffmpeg options, but you can manually modify the options to be send to ffmpeg. Also, the container is determined from the file extension (e.g. name your video `encode.mkv` will use the Matroska container).
 
 ### Ram Search
 
