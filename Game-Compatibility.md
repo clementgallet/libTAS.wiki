@@ -37,7 +37,9 @@ Audio playback needs to be controlled for a correct playback when game is paused
 | Hotline Miami       | Qt5           | instable | Common freezes, relies entirely on time hack, rendering thread is not main thread (thanks Qt...)! |
 | Jazzpunk            | Unity         | working | Mouse movement uses warp and is not usable |
 | Limbo               | SDL2          | working | Needs `Time tracking > Main thread > SDL_GetPerformanceCounter()` to prevent a softlock at startup |
+| Mari0               | LÖVE/SDL2     | working | |
 | Metal Slug          | SDL2          | working | |
+| Osmos               | ???           | working | Needs `Time tracking > Main thread > gettimeofday()` to prevent softlocks |
 | Owlboy              | FNA/SDL2      | working | Needs `Time tracking > Main thread > clock_gettime()` to prevent softlocks |
 | Papers Please       | OpenFL        | softlocks at startup | Uses SDL Timer which is not supported |
 | Rogue Legacy        | FNA/SDL2      | crash at startup | Crash at audio buffer init |
